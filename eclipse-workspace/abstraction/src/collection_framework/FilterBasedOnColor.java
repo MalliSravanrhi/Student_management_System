@@ -1,0 +1,13 @@
+package collection_framework;
+
+import java.util.Comparator;
+
+public class FilterBasedOnColor implements Comparator<Bike>{
+
+	@Override
+	public int compare(Bike b1, Bike b2) 
+	{
+		return b1.getColor().compareTo(b2.getColor());
+	}
+
+}

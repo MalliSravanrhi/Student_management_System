@@ -1,0 +1,7 @@
+127.0.0.1 - - [04/Apr/2025:08:29:26 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/Apr/2025:08:29:27 +0530] "GET /schoolmanagement/welcome.html HTTP/1.1" 200 225
+0:0:0:0:0:0:0:1 - - [04/Apr/2025:08:29:27 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [04/Apr/2025:08:29:35 +0530] "GET /schoolmanagement/add? HTTP/1.1" 200 391
+0:0:0:0:0:0:0:1 - - [04/Apr/2025:08:30:00 +0530] "POST /schoolmanagement/register HTTP/1.1" 200 225
+0:0:0:0:0:0:0:1 - - [04/Apr/2025:08:30:37 +0530] "POST /schoolmanagement/register HTTP/1.1" 200 225
+0:0:0:0:0:0:0:1 - - [04/Apr/2025:08:30:57 +0530] "POST /schoolmanagement/register HTTP/1.1" 200 225

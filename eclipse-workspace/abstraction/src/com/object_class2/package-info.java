@@ -1,0 +1,1 @@
+package com.object_class2;

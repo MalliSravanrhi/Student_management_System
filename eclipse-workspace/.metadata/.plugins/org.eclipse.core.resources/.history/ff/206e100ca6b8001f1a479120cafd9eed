@@ -1,0 +1,22 @@
+package javaPractice;
+
+public class Devi 
+{
+	public static void display()
+	{
+		System.out.println("display starts");
+	}
+
+	public static void main(String[] args) 
+	{
+		System.out.println("sravanthi");
+		display();
+		System.out.println("122");
+		System.out.println("121");
+		System.out.println("172");
+		
+	}
+
+	}
+
+

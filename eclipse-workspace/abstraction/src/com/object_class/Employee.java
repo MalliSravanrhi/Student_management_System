@@ -1,0 +1,21 @@
+package com.object_class;
+
+public class Employee 
+{
+	int id;
+	String name;
+	int age;
+	double salary;
+	public Employee(int id, String name,int age, double salary)
+	{
+		this.id = id;
+		this.name = name;
+		this.age = age;
+		this.salary = salary;
+	}
+	@Override
+	public String toString()
+	{
+		return this.id+""+this.name+""+this.age+""+this.salary;
+	}
+}

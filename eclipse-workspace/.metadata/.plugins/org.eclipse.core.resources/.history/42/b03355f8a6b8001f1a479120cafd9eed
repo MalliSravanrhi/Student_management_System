@@ -1,0 +1,26 @@
+package javaPractice;
+
+public class Devi 
+{
+	public static void sim()
+	{
+		System.out.println("first program");
+	}
+	public void view()
+	{
+		System.out.println("deviprasanthi");
+	}
+	public static void main(String[] args)
+	{
+		
+		System.out.println("second program");
+		sim();
+		System.out.println("third program");
+		Devi d1=new Devi();
+		d1.view();
+		System.out.println(" this is home page");
+		
+	}
+	}
+
+
